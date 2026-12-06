@@ -4,7 +4,7 @@ cask "faceunlock" do
 
   url "https://github.com/lieolon/face_unloc/releases/download/v#{version}/FaceUnlock-#{version}.dmg"
   name "FaceUnlock"
-  desc "Unlock your Mac with your face using the built-in camera"
+  desc "Unlock the computer with your face using the built-in camera"
   homepage "https://github.com/lieolon/face_unloc"
 
   livecheck do
